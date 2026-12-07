@@ -2,7 +2,7 @@
 
 Sistema de gestión de servicios turísticos para la agencia Llanquihue Tour.
 
-**Autor:** [Tu nombre]
+**Autor:** Carlos Contreras
 **Asignatura:** Desarrollo Orientado a Objetos I, Duoc UC
 **Actividad:** Semana 7, "Aplicando polimorfismo y colecciones genéricas"
 
