@@ -1,55 +1,74 @@
 # LlanquihueTourApp
 
-Sistema de gestión de servicios turísticos para la agencia Llanquihue Tour.
+Sistema de gestión para la agencia de turismo **Llanquihue Tour**, desarrollado en Java para la asignatura Desarrollo Orientado a Objetos I (Duoc UC).
 
-**Autor:** [Carlos Contreras]
+**Autor:** [tu nombre]
 
-**Asignatura:** Desarrollo Orientado a Objetos I, Duoc UC
+## Descripción
 
-**Actividad:** Semana 7, "Aplicando polimorfismo y colecciones genéricas"
+Esta versión amplía el sistema de semanas anteriores para gestionar distintas entidades de la agencia (servicios turísticos, guías, colaboradores externos y vehículos) desde una misma colección. Para lograrlo se usa:
 
-## Desarrollo de la Semana 7
-
-- Se sobrescribió `mostrarInformacion()` en `RutaGastronomica`,
-  `PaseoLacustre` y `ExcursionCultural`, usando `@Override`.
-- `ServicioTuristico` (superclase) define una implementación base de
-  `mostrarInformacion()`, que cada subclase extiende con su información propia.
-- `GestorServicios` almacena 5 servicios de distintos tipos en una
-  `List<ServicioTuristico>`.
-- La lista se recorre con un `for-each` y cada objeto muestra su información
-  según su tipo real (polimorfismo), sin usar `instanceof`.
-- El proyecto está organizado en los paquetes `model`, `data` y `ui`.
+- Una **interfaz común** (`Registrable`) que define un contrato de comportamiento.
+- **Herencia y polimorfismo** entre las clases de las entidades.
+- Una **colección genérica** (`ArrayList<Registrable>`) recorrida con `for-each`, donde `instanceof` diferencia el tipo real de cada objeto.
+- Una **interfaz gráfica básica** con `JOptionPane` para ingresar y visualizar entidades.
 
 ## Estructura del proyecto
 
 ```
-LlanquihueTourApp/
-├── README.md
-└── src/
-    ├── model/   ServicioTuristico, RutaGastronomica, PaseoLacustre, ExcursionCultural
-    ├── data/    GestorServicios
-    └── ui/      Main
+LlanquihueTourApp
+└── src
+    ├── model   → interfaz y clases de las entidades
+    ├── data    → gestión de la colección
+    └── ui      → interfaz gráfica y clase principal
 ```
 
-## Requisitos
+## Clases e interfaces
 
-- JDK 8 o superior.
+### Paquete `model`
 
-## Compilar y ejecutar
+| Clase / Interfaz | Descripción |
+|---|---|
+| `Registrable` | Interfaz con el método `mostrarResumen()`, contrato común de todas las entidades. |
+| `Persona` | Superclase con nombre y RUT. Implementa `Registrable`. |
+| `GuiaTuristico` | Hereda de `Persona`. Agrega el idioma. |
+| `ColaboradorExterno` | Hereda de `Persona`. Agrega la empresa. |
+| `ServicioTuristico` | Superclase de los servicios, con nombre y duración. Implementa `Registrable`. |
+| `RutaGastronomica` | Hereda de `ServicioTuristico`. Agrega el número de paradas de degustación. |
+| `PaseoLacustre` | Hereda de `ServicioTuristico`. Agrega el tipo de embarcación. |
+| `ExcursionCultural` | Hereda de `ServicioTuristico`. Agrega el sitio patrimonial visitado. |
+| `Vehiculo` | Implementa `Registrable` directamente. Guarda patente y capacidad de pasajeros. |
 
-Desde la carpeta raíz del proyecto:
+### Paquete `data`
 
-```
-javac -encoding UTF-8 -d out src/model/*.java src/data/*.java src/ui/*.java
-java -cp out ui.Main
-```
+| Clase | Descripción |
+|---|---|
+| `GestorEntidades` | Mantiene un `ArrayList<Registrable>` con datos de ejemplo, permite agregar entidades y las recorre usando `instanceof` para aplicar lógica distinta según el tipo. |
 
-También se puede ejecutar desde NetBeans con **Run > Run Project**.
+### Paquete `ui`
 
-## Ejemplo de salida
+| Clase | Descripción |
+|---|---|
+| `MenuPrincipal` | Menú gráfico con `JOptionPane`: agregar guía, vehículo o colaborador, y ver entidades. Valida datos vacíos y capacidad numérica. |
+| `Main` | Clase principal. Crea el gestor y lanza el menú. |
 
-```
-Servicio: Experiencia Gastronomica en Puerto Octay | Duracion: 3.5 horas | Tipo: Ruta Gastronomica | Paradas de degustacion: 5
-Servicio: Recorrido por Lago Llanquihue | Duracion: 2.5 horas | Tipo: Paseo Lacustre | Embarcacion: Yate
-Servicio: Visita Histórica a Osorno | Duracion: 3.0 horas | Tipo: Excursion Cultural | Sitio Patrimonial: Museo Histórico Municipal
-```
+## Funcionamiento
+
+1. Al iniciar, el gestor carga 6 entidades de ejemplo.
+2. El menú permite registrar nuevos guías, vehículos y colaboradores mediante cuadros de diálogo.
+3. La opción **Ver entidades** muestra los resúmenes en una ventana y, por consola, el detalle diferenciado por tipo con `instanceof`.
+
+## Cómo ejecutar
+
+**Requisitos:** JDK 8 o superior.
+
+### Desde IntelliJ IDEA
+
+1. Clona el repositorio o descárgalo como ZIP:
+   ```
+   git clone [URL de tu repositorio]
+   ```
+2. Abre la carpeta del proyecto en IntelliJ IDEA.
+3. Marca la carpeta `src` como *Sources Root* si no lo está.
+4. Abre `ui/Main.java` y ejecuta el método `main` (botón ▶).
+5. Usa el menú gráfico y revisa la consola para ver la salida de **Ver entidades**.
