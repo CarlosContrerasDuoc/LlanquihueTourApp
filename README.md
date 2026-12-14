@@ -66,7 +66,7 @@ LlanquihueTourApp
 
 1. Clona el repositorio o descárgalo como ZIP:
    ```
-   git clone [URL de tu repositorio]
+   git clone [https://github.com/CarlosContrerasDuoc/LlanquihueTourApp]
    ```
 2. En NetBeans, ve a *File → Open Project* y selecciona la carpeta `LlanquihueTourApp`.
 3. Abre la clase `Main` (paquete `ui`).
