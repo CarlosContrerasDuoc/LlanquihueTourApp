@@ -2,7 +2,7 @@
 
 Sistema de gestión para la agencia de turismo **Llanquihue Tour**, desarrollado en Java para la asignatura Desarrollo Orientado a Objetos I (Duoc UC).
 
-**Autor:** [Carlos Contreras]
+**Autor:** Carlos Contreras
 
 ## Descripción
 
@@ -66,9 +66,10 @@ LlanquihueTourApp
 
 1. Clona el repositorio o descárgalo como ZIP:
    ```
-   git clone [https://github.com/CarlosContrerasDuoc/LlanquihueTourApp]
+   git clone https://github.com/CarlosContrerasDuoc/LlanquihueTourApp.git
    ```
-2. En NetBeans, ve a *File → Open Project* y selecciona la carpeta `LlanquihueTourApp`.
-3. Abre la clase `Main` (paquete `ui`).
-4. Haz clic derecho sobre `Main.java` y elige **Run File** (o presiona `Shift + F6`).
-5. Usa el menú gráfico y revisa la consola de salida de NetBeans para ver el resultado de **Ver entidades**.
+2. En NetBeans, ve a *File → New Project → Java with Existing Sources* (categoría *Java*, tipo *Java Project with Existing Sources*).
+3. Ponle un nombre al proyecto y, en el paso de *Source Package Folders*, agrega la carpeta `src` del repositorio clonado.
+4. Abre la clase `Main` (paquete `ui`).
+5. Haz clic derecho sobre `Main.java` y elige **Run File** (o presiona `Shift + F6`).
+6. Usa el menú gráfico y revisa la consola de salida de NetBeans para ver el resultado de **Ver entidades**.
