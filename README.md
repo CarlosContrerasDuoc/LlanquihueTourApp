@@ -60,15 +60,15 @@ LlanquihueTourApp
 
 ## Cómo ejecutar
 
-**Requisitos:** JDK 8 o superior.
+**Requisitos:** JDK 8 o superior y Apache NetBeans.
 
-### Desde IntelliJ IDEA
+### Desde NetBeans
 
 1. Clona el repositorio o descárgalo como ZIP:
    ```
    git clone [URL de tu repositorio]
    ```
-2. Abre la carpeta del proyecto en IntelliJ IDEA.
-3. Marca la carpeta `src` como *Sources Root* si no lo está.
-4. Abre `ui/Main.java` y ejecuta el método `main` (botón ▶).
-5. Usa el menú gráfico y revisa la consola para ver la salida de **Ver entidades**.
+2. En NetBeans, ve a *File → Open Project* y selecciona la carpeta `LlanquihueTourApp`.
+3. Abre la clase `Main` (paquete `ui`).
+4. Haz clic derecho sobre `Main.java` y elige **Run File** (o presiona `Shift + F6`).
+5. Usa el menú gráfico y revisa la consola de salida de NetBeans para ver el resultado de **Ver entidades**.
