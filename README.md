@@ -2,7 +2,7 @@
 
 Sistema de gestión para la agencia de turismo **Llanquihue Tour**, desarrollado en Java para la asignatura Desarrollo Orientado a Objetos I (Duoc UC).
 
-**Autor:** [tu nombre]
+**Autor:** [Carlos Contreras]
 
 ## Descripción
 
