@@ -35,4 +35,11 @@ public class PaseoLacustre extends ServicioTuristico {
         super.mostrarInformacion();
         System.out.println(" | Tipo: Paseo Lacustre | Embarcacion: " + tipoEmbarcacion);
     }
+    
+    //Sobreescritura del metodo de Registrable.
+    //Reutiliza el resumen base con super y agrega el tipo de embarcacion.
+    @Override
+    public String mostrarResumen() {
+    return super.mostrarResumen() + " | Tipo: Paseo Lacustre | Embarcacion: " + tipoEmbarcacion;   
+    }
 }

@@ -4,7 +4,7 @@
  */
 package ui;
 
-import data.GestorServicios;
+import data.GestorEntidades;
 
 /**
  *
@@ -17,10 +17,11 @@ public class Main {
      */
     public static void main(String[] args) {
         //Instaciamos el gestor de datos
-        GestorServicios gestor = new GestorServicios();
+        GestorEntidades gestor = new GestorEntidades();
         
         //Llamamos al metodo polimorfico
-        gestor.mostrarTodosLosServicios();
+        new MenuPrincipal(gestor).iniciar();
+       
         
             
         

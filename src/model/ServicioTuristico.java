@@ -10,7 +10,7 @@ package model;
  */
 
 //SuperClase
-public class ServicioTuristico {
+public class ServicioTuristico implements Registrable {
     private String nombre;
     private double duracionHoras;
 
@@ -41,5 +41,13 @@ public class ServicioTuristico {
     //Metodo base para sobreescribir en las subclases y asi mismo aplicando polimorfismo.
     public void mostrarInformacion(){
         System.out.print("Servicio: " + nombre + " | Duracion: " + duracionHoras + " horas");
+    }
+    
+    //Implementacion del contrato de la interfaz Registrable.
+    //Devuelve el resumen base del servicio (nombre y duracion) para que las subclases lo amplien.
+    @Override
+    public String mostrarResumen() {
+        return "Servicio: " + nombre + " | Duracion: " + duracionHoras + " horas";
+        
     }
 }

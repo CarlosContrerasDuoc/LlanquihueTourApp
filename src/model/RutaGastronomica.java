@@ -35,6 +35,15 @@ public class RutaGastronomica extends ServicioTuristico {
     @Override
     public void mostrarInformacion(){
         super.mostrarInformacion();
-        System.out.println(" | Tipo: Ruta Gastronomica | Paradas de degustacion: " + numeroDeParadas);
+        System.out.println(" | Tipo: Ruta Gastronomica | Paradas de degustacion: " + numeroDeParadas);     
+    }
+    
+    
+    //Sobreescritura del metodo de Registrable.
+    //Reutiliza el resumen base con super y agrega el numero de paradas de degustacion.    
+    @Override
+    public String mostrarResumen() {
+    return super.mostrarResumen() + " | Tipo: Ruta Gastronomica | Paradas de degustacion: " + numeroDeParadas;
+   
     }
 }
