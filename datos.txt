@@ -1,0 +1,2 @@
+Guia;12345678;Carlos;912345678;Los Aromos;123;Puerto Varas;Turismo;3
+Vehiculo;Minibus;20

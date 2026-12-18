@@ -9,33 +9,41 @@ package model;
  * @author carlo
  */
 public class Vehiculo implements Registrable {
-    private String patente;
-    private int capacidadPasajeros;
+    private String modelo;
+    private int capacidad;
 
-    public Vehiculo(String patente, int capacidadPasajeros) {
-        this.patente = patente;
-        this.capacidadPasajeros = capacidadPasajeros;
+    public Vehiculo() {
     }
 
-    public String getPatente() {
-        return patente;
+    public Vehiculo(String modelo, int capacidad) {
+        this.modelo = modelo;
+        this.capacidad = capacidad;
     }
 
-    public void setPatente(String patente) {
-        this.patente = patente;
+    public String getModelo() {
+        return modelo;
     }
 
-    public int getCapacidadPasajeros() {
-        return capacidadPasajeros;
+    public void setModelo(String modelo) {
+        this.modelo = modelo;
     }
 
-    public void setCapacidadPasajeros(int capacidadPasajeros) {
-        this.capacidadPasajeros = capacidadPasajeros;
+    public int getCapacidad() {
+        return capacidad;
+    }
+
+    public void setCapacidad(int capacidad) {
+        this.capacidad = capacidad;
     }
     
     @Override
-    public String mostrarResumen(){
-        return "Vehiculo: " + patente + " | Tipo: Transporte | Capacidad: " + capacidadPasajeros;
+    public String mostrarResumen() {
+        return "[VEHICULO] Modelo: " + modelo + " | Capacidad: " + capacidad + " pasajeros";
     }
-    
+
+    @Override
+    public String toString() {
+        return "Modelo: " + modelo + " | Capacidad: " + capacidad + "pasajeros";
+    }
+
 }

@@ -9,7 +9,5 @@ package model;
  * @author carlo
  */
 public interface Registrable {
-    
     String mostrarResumen();
-    
 }
